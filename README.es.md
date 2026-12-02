@@ -78,7 +78,7 @@ Las instrucciones de instalación se agregan con la primera versión funcional (
 
 ## Autor
 
-**Juan David Caballero Quevedo** — Ingeniero de IA · IA segura · Desarrollador de videojuegos
+**Juan David Caballero Quevedo** — Ingeniero de IA · Ingeniería de datos · IA segura
 
 ## Licencia
 
