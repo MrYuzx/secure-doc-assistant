@@ -77,7 +77,7 @@ Setup instructions will be added with the first working version (milestone 1 in 
 
 ## Author
 
-**Juan David Caballero Quevedo** — AI Engineer · Secure AI · Game developer
+**Juan David Caballero Quevedo** — AI Engineer · Data Engineering · Secure AI
 
 ## License
 
